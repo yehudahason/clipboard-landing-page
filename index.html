@@ -28,8 +28,8 @@
     </header>
     <main>
       <div class="btn-con">
-        <button class="btn ios">Download for iOS</button>
-        <button class="btn mac">Download for Mac</button>
+        <button class="btn ios" type="button">Download for iOS</button>
+        <button class="btn mac" type="button">Download for Mac</button>
       </div>
       <section class="section1">
         <h3>Keep track of your snippets</h3>
@@ -79,14 +79,14 @@
             </p>
           </div>
           <div class="item">
-            <img src="./img/icon-text.svg" alt="text" />
+            <img src="./img/icon-text.svg" alt="icon-text" />
             <h4>Plain text snippets</h4>
             <p class="p-8">
               Remove unwanted formatting from copied text for a consistent look.
             </p>
           </div>
           <div class="item">
-            <img src="./img/icon-preview.svg" alt="preview" />
+            <img src="./img/icon-preview.svg" alt="icon-preview" />
             <h4>Sneak preview</h4>
             <p class="p-8">
               Quick preview of all snippets on your Clipboard for easy access.
@@ -107,30 +107,54 @@
         </div>
       </section>
       <section class="section5">
-        <h3>Clipboard for iOS and Mac</h3>
+        <h3>Clipboard for iOS and Mac OS</h3>
         <p class="p-7">
-          OS Available for free on the App Store. Download for Mac or iOS, sync
+          Available for free on the App Store. Download for Mac or iOS, sync
           with iCloud and you’re ready to start adding to your clipboard.
         </p>
         <div class="btn-con">
-          <button class="btn ios">Download for iOS</button>
-          <button class="btn mac">Download for Mac</button>
+          <button class="btn ios" type="button">Download for iOS</button>
+          <button class="btn mac" type="button">Download for Mac</button>
         </div>
       </section>
     </main>
-    <footer class="attribution">
-      <img src="./img/logo.svg" alt="" />
-      <div class="links">
-        <p class="p-7">FAQs</p>
-        <p class="p-7">Contact Us</p>
-        <p class="p-7">Privacy Policy</p>
-        <p class="p-7">Press Kit</p>
-        <p class="p-7">Install Guide</p>
-      </div>
-      <div class="socials">
-        <img src="./img/icon-facebook.svg" alt="facebook" />
-        <img src="./img/icon-twitter.svg" alt="tweeter" />
-        <img src="./img/icon-instagram.svg" alt="instagram" />
+    <footer>
+      <img src="./img/logo.svg" alt="logo" />
+      <ul class="links" aria-label="links">
+        <li class="p-7"><a href="">FAQs</a></li>
+        <li class="p-7"><a href="">Contact Us</a></li>
+        <li class="p-7"><a href="">Privacy Policy</a></li>
+        <li class="p-7"><a href="">Press Kit</a></li>
+        <li class="p-7"><a href="">Install Guide</a></li>
+      </ul>
+      <ul class="socials" aria-label="follow us">
+        <li aria-label="facebook">
+          <a href="">
+            <img src="./img/icon-facebook.svg" alt="follow us on facebook" />
+          </a>
+        </li>
+        <li aria-label="twitter">
+          <a href="">
+            <img src="./img/icon-twitter.svg" alt="follow us on twitter" />
+          </a>
+        </li>
+        <li aria-label="instagram">
+          <a href="">
+            <img src="./img/icon-instagram.svg" alt="follow us on instagram" />
+          </a>
+        </li>
+      </ul>
+
+      <div class="attribution">
+        <span class="separator" aria-hidden="true"> • </span>
+        Coded by
+        <a
+          href="https://www.frontendmentor.io/profile/yehudahason"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          @Yehuda Hason
+        </a>
       </div>
     </footer>
   </body>
